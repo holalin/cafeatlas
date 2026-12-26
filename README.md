@@ -1,6 +1,5 @@
 # 咖星图（CafeAtlas）
-
-大连独立精品咖啡 **3D 实景空间指南** —— 基于 `Vue 3 + TypeScript + Three.js + @sparkjsdev/spark` 与 `Python FastAPI` 的前后端分离原型，内置 3D 高斯溅射（3DGS）实景看座、全大连 10 区建筑感星图、3D 城市文化咖啡护照、商家工作台与 1 分钟 3D 锚点打点后台。
+独立精品咖啡 **3D 实景空间指南** —— 基于 `Vue 3 + TypeScript + Three.js + @sparkjsdev/spark` 与 `Python FastAPI` 的前后端分离原型，内置 3D 高斯溅射（3DGS）实景看座、全大连 10 区建筑感星图、3D 城市文化咖啡护照、商家工作台与 1 分钟 3D 锚点打点后台。
 
 > 默认开启 `VITE_USE_MOCK=true` 开箱即用演示模式，无需后端或地图 Key 即可直接运行体验。
 
